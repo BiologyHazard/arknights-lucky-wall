@@ -169,7 +169,7 @@ def draw_pmf_cdf_fig(
     ax2.set_title("累积分布函数", fontweight="bold")
     ax1.set_ylabel("概率", fontweight="bold")
     ax2.set_ylabel("累积概率", fontweight="bold")
-    ax2.set_xlabel("寻访玉数", fontweight="bold")
+    ax2.set_xlabel("合成玉数量", fontweight="bold")
 
     for ax in (ax1, ax2):
         # 绘制水印
@@ -312,7 +312,7 @@ def draw_multi_cdf_fig(
     )
     ax.set_title("累积分布函数", fontweight="bold")
     ax.set_ylabel("累积概率", fontweight="bold")
-    ax.set_xlabel("寻访玉数", fontweight="bold")
+    ax.set_xlabel("合成玉数量", fontweight="bold")
 
     # 启用 minor tick
     ax.minorticks_on()
